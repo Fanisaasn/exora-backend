@@ -3,3 +3,221 @@ Akses dari HP/emulator: http://192.168.56.1:3000
 Akses dari HP/emulator: http://10.213.183.17:3000
 Terhubung ke SQLite: exora.db
 6/24/2026, 6:38:04 PM - [GET] /health -> 200 (10ms)
+6/24/2026, 6:38:15 PM - [GET] /health -> 200 (2ms)
+6/24/2026, 6:38:21 PM - [GET] /events -> 200 (3ms)
+6/24/2026, 6:39:06 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:06 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:39:08 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:17 PM - [POST] /events/join -> 200 (10ms)
+6/24/2026, 6:39:17 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:28 PM - [POST] /api/login -> 401 (2ms)
+6/24/2026, 6:39:28 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:28 PM - [GET] /events/36/participants -> 200 (2ms)
+6/24/2026, 6:39:28 PM - [GET] /events/35/participants -> 200 (1ms)
+6/24/2026, 6:39:28 PM - [GET] /events/28/participants -> 200 (2ms)
+6/24/2026, 6:39:28 PM - [GET] /events/33/participants -> 200 (1ms)
+6/24/2026, 6:39:28 PM - [GET] /events/32/participants -> 200 (2ms)
+6/24/2026, 6:39:28 PM - [GET] /events/30/participants -> 200 (1ms)
+6/24/2026, 6:39:28 PM - [GET] /events/27/participants -> 200 (1ms)
+6/24/2026, 6:39:28 PM - [GET] /events/26/participants -> 200 (1ms)
+6/24/2026, 6:39:28 PM - [GET] /events/23/participants -> 200 (1ms)
+6/24/2026, 6:39:28 PM - [GET] /events/18/participants -> 200 (2ms)
+6/24/2026, 6:39:28 PM - [GET] /events/6/participants -> 200 (2ms)
+6/24/2026, 6:39:28 PM - [GET] /events/5/participants -> 200 (3ms)
+6/24/2026, 6:39:30 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:39:33 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:33 PM - [GET] /events/5/participants -> 200 (2ms)
+=================================
+DELETE EVENT DIPANGGIL
+Method : DELETE
+URL    : /api/events/5
+Params : [Object: null prototype] { id: '5' }
+Body   : undefined
+Query  : [Object: null prototype] {}
+ID     : 5
+=================================
+DATA EVENT DITEMUKAN:
+{
+  id: 5,
+  name: 'bzbsb',
+  date: 'Jun 24, 2026',
+  time: '06:29 AM',
+  location: null,
+  description: 'yshs',
+  status: 'Upcoming',
+  created_at: '2026-06-24T02:52:20.582Z'
+}
+ROWS DELETED: 1
+EVENT BERHASIL DIHAPUS: 5
+6/24/2026, 6:39:35 PM - [DELETE] /events/5 -> 200 (20ms)
+6/24/2026, 6:39:35 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:36 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:36 PM - [GET] /events/6/participants -> 200 (2ms)
+=================================
+DELETE EVENT DIPANGGIL
+Method : DELETE
+URL    : /api/events/6
+Params : [Object: null prototype] { id: '6' }
+Body   : undefined
+Query  : [Object: null prototype] {}
+ID     : 6
+=================================
+DATA EVENT DITEMUKAN:
+{
+  id: 6,
+  name: 'hsbzbd',
+  date: 'Jun 24, 2026',
+  time: '06:37 AM',
+  location: null,
+  description: 'ehgss',
+  status: 'Registration Open',
+  created_at: '2026-06-24T03:44:17.896Z'
+}
+ROWS DELETED: 1
+EVENT BERHASIL DIHAPUS: 6
+6/24/2026, 6:39:39 PM - [DELETE] /events/6 -> 200 (13ms)
+6/24/2026, 6:39:39 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:40 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:40 PM - [GET] /events/26/participants -> 200 (2ms)
+=================================
+DELETE EVENT DIPANGGIL
+Method : DELETE
+URL    : /api/events/26
+Params : [Object: null prototype] { id: '26' }
+Body   : undefined
+Query  : [Object: null prototype] {}
+ID     : 26
+=================================
+DATA EVENT DITEMUKAN:
+{
+  id: 26,
+  name: 'gdfgsd',
+  date: 'Jun 24, 2026',
+  time: '04:30 PM',
+  location: 'fsdf',
+  description: 'dfsdf',
+  status: 'Registration Open',
+  created_at: '2026-06-24T06:31:02.951Z'
+}
+ROWS DELETED: 1
+EVENT BERHASIL DIHAPUS: 26
+6/24/2026, 6:39:42 PM - [DELETE] /events/26 -> 200 (13ms)
+6/24/2026, 6:39:42 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:39:44 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:44 PM - [GET] /events/30/participants -> 200 (2ms)
+=================================
+DELETE EVENT DIPANGGIL
+Method : DELETE
+URL    : /api/events/30
+Params : [Object: null prototype] { id: '30' }
+Body   : undefined
+Query  : [Object: null prototype] {}
+ID     : 30
+=================================
+DATA EVENT DITEMUKAN:
+{
+  id: 30,
+  name: 'baru',
+  date: 'Jun 24, 2026',
+  time: '03:38 PM',
+  location: 'bandung',
+  description: null,
+  status: 'Ongoing',
+  created_at: '2026-06-24T08:38:51.087Z'
+}
+ROWS DELETED: 1
+EVENT BERHASIL DIHAPUS: 30
+6/24/2026, 6:39:46 PM - [DELETE] /events/30 -> 200 (11ms)
+6/24/2026, 6:39:46 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:47 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:39:47 PM - [GET] /events/32/participants -> 200 (3ms)
+=================================
+DELETE EVENT DIPANGGIL
+Method : DELETE
+URL    : /api/events/32
+Params : [Object: null prototype] { id: '32' }
+Body   : undefined
+Query  : [Object: null prototype] {}
+ID     : 32
+=================================
+DATA EVENT DITEMUKAN:
+{
+  id: 32,
+  name: 'test',
+  date: 'Jun 24, 2026',
+  time: '03:52 PM',
+  location: 'k',
+  description: null,
+  status: 'Registration Open',
+  created_at: '2026-06-24T08:53:10.687Z'
+}
+ROWS DELETED: 1
+EVENT BERHASIL DIHAPUS: 32
+6/24/2026, 6:39:49 PM - [DELETE] /events/32 -> 200 (12ms)
+6/24/2026, 6:39:49 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:39:50 PM - [GET] /events -> 200 (3ms)
+6/24/2026, 6:39:50 PM - [GET] /events/33/participants -> 200 (3ms)
+6/24/2026, 6:39:53 PM - [PUT] /events/33 -> 200 (6ms)
+6/24/2026, 6:39:53 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:39:56 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:39:56 PM - [GET] /events/33/participants -> 200 (2ms)
+6/24/2026, 6:40:01 PM - [PUT] /events/33 -> 200 (5ms)
+6/24/2026, 6:40:01 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:40:03 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:40:03 PM - [GET] /events/33/participants -> 200 (1ms)
+=================================
+DELETE EVENT DIPANGGIL
+Method : DELETE
+URL    : /api/events/33
+Params : [Object: null prototype] { id: '33' }
+Body   : undefined
+Query  : [Object: null prototype] {}
+ID     : 33
+=================================
+DATA EVENT DITEMUKAN:
+{
+  id: 33,
+  name: 'test',
+  date: 'Jun 24, 2026',
+  time: '04:34 PM',
+  location: 'jakarta',
+  description: '',
+  status: 'Ongoing',
+  created_at: '2026-06-24T09:34:16.753Z'
+}
+ROWS DELETED: 1
+EVENT BERHASIL DIHAPUS: 33
+6/24/2026, 6:40:06 PM - [DELETE] /events/33 -> 200 (13ms)
+6/24/2026, 6:40:06 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:40:07 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:40:07 PM - [GET] /events/35/participants -> 200 (2ms)
+6/24/2026, 6:40:09 PM - [PUT] /events/35 -> 200 (1ms)
+6/24/2026, 6:40:09 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:40:10 PM - [GET] /events -> 200 (2ms)
+6/24/2026, 6:40:10 PM - [GET] /events/35/participants -> 200 (3ms)
+=================================
+DELETE EVENT DIPANGGIL
+Method : DELETE
+URL    : /api/events/35
+Params : [Object: null prototype] { id: '35' }
+Body   : undefined
+Query  : [Object: null prototype] {}
+ID     : 35
+=================================
+DATA EVENT DITEMUKAN:
+{
+  id: 35,
+  name: 'halo',
+  date: 'Jun 24, 2026',
+  time: '06:00 PM',
+  location: 'jsjdud',
+  description: 'hehdbx',
+  status: 'Registration Open',
+  created_at: '2026-06-24T11:31:17.840Z'
+}
+ROWS DELETED: 1
+EVENT BERHASIL DIHAPUS: 35
+6/24/2026, 6:40:11 PM - [DELETE] /events/35 -> 200 (18ms)
+6/24/2026, 6:40:12 PM - [GET] /events -> 200 (1ms)
+6/24/2026, 6:40:17 PM - [GET] /api/about-us -> 200 (2ms)
+6/24/2026, 6:40:22 PM - [PUT] /api/about-us -> 404 (2ms)
