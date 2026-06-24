@@ -1,0 +1,5 @@
+Server berjalan di http://localhost:3000
+Akses dari HP/emulator: http://192.168.56.1:3000
+Akses dari HP/emulator: http://10.213.183.17:3000
+Terhubung ke SQLite: exora.db
+6/24/2026, 6:38:04 PM - [GET] /health -> 200 (10ms)
